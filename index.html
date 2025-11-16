@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>To do List - Modulo 3 Desafio 5</title>
+
+  <!-- Vincular CSS externo -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Todo List</h1>
+  <hr>
+
+  <label>Nueva tarea</label><br>
+  <input type="text" id="nuevaTarea" class="input-text" />
+  <button id="btnAgregar" class="btn">Agregar</button>
+
+  <div class="row">
+    <p>Total: <span id="total">0</span></p>
+    <p>Realizadas: <span id="realizadas">0</span></p>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Tarea</th>
+        <th>Realizada</th>
+        <th>Eliminar</th>
+      </tr>
+    </thead>
+    <tbody id="listaTareas"></tbody>
+  </table>
+</div>
+
+<!-- Tu archivo JavaScript -->
+<script src="./assets/js/script.js"></script>
+</body>
+</html>
